@@ -1,4 +1,4 @@
-{"market":"JPY","name":"Japanese yen","cftc_code":"097741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-11-24","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
+{"market":"JPY","name":"Japanese yen","cftc_code":"097741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-01","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
 ["2010-01-05",104231,20634,37445,41,-16811,-16.13,68983,41659,27324,26.21,14573,25086,-10513,-10.09],
 ["2010-01-12",120568,21951,38695,319,-16744,-13.89,82160,49902,32258,26.76,16138,31652,-15514,-12.87],
 ["2010-01-19",122367,23718,40814,407,-17096,-13.97,80293,51178,29115,23.79,17949,29968,-12019,-9.82],
@@ -880,5 +880,6 @@
 ["2026-11-03",380641,227198,124877,4152,102321,26.88,113315,216482,-103167,-27.1,35976,35130,846,0.22],
 ["2026-11-10",388875,249759,126646,3911,123113,31.66,100197,215733,-115536,-29.71,35008,42585,-7577,-1.95],
 ["2026-11-17",390361,258756,142439,4564,116317,29.8,92545,204045,-111500,-28.56,34496,39313,-4817,-1.23],
-["2026-11-24",477275,272624,132906,21309,139718,29.27,151453,286342,-134889,-28.26,31889,36718,-4829,-1.01]
+["2026-11-24",477275,272624,132906,21309,139718,29.27,151453,286342,-134889,-28.26,31889,36718,-4829,-1.01],
+["2026-12-01",458509,230603,139988,18709,90615,19.76,174277,252653,-78376,-17.09,34920,47159,-12239,-2.67]
 ]}
