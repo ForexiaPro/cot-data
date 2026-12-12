@@ -1,4 +1,4 @@
-{"market":"CAD","name":"Canadian dollar","cftc_code":"090741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-01","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
+{"market":"CAD","name":"Canadian dollar","cftc_code":"090741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-08","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
 ["2010-01-05",107554,51736,11540,100,40196,37.37,13715,80381,-66666,-61.98,42003,15533,26470,24.61],
 ["2010-01-12",117310,60219,11524,70,48695,41.51,15139,89153,-74014,-63.09,41882,16563,25319,21.58],
 ["2010-01-19",120271,58048,11245,41,46803,38.91,17807,91505,-73698,-61.28,44375,17480,26895,22.36],
@@ -881,5 +881,6 @@
 ["2026-11-10",342677,107703,140295,3698,-32592,-9.51,203664,161803,41861,12.22,27612,36881,-9269,-2.7],
 ["2026-11-17",358186,111591,156639,3442,-45048,-12.58,214098,157878,56220,15.7,29055,40227,-11172,-3.12],
 ["2026-11-24",395468,111745,146716,4825,-34971,-8.84,251886,204047,47839,12.1,27012,39880,-12868,-3.25],
-["2026-12-01",353774,70597,135692,5344,-65095,-18.4,249214,172780,76434,21.61,28619,39958,-11339,-3.21]
+["2026-12-01",353774,70597,135692,5344,-65095,-18.4,249214,172780,76434,21.61,28619,39958,-11339,-3.21],
+["2026-12-08",360559,30914,135945,19215,-105031,-29.13,279575,165770,113805,31.56,30855,39629,-8774,-2.43]
 ]}

@@ -1,4 +1,4 @@
-{"market":"MXN","name":"Mexican peso","cftc_code":"095741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-01","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
+{"market":"MXN","name":"Mexican peso","cftc_code":"095741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-08","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
 ["2010-01-05",96759,69341,7354,245,61987,64.06,21314,87103,-65789,-67.99,5859,2057,3802,3.93],
 ["2010-01-12",104662,81605,5708,243,75897,72.52,16012,97131,-81119,-77.51,6802,1580,5222,4.99],
 ["2010-01-19",112382,87090,7843,228,79247,70.52,17005,102528,-85523,-76.1,8059,1783,6276,5.58],
@@ -881,5 +881,6 @@
 ["2026-11-10",280942,98608,76815,2507,21793,7.76,174262,196529,-22267,-7.93,5565,5091,474,0.17],
 ["2026-11-17",279437,98705,73458,1727,25247,9.03,173856,199308,-25452,-9.11,5149,4944,205,0.07],
 ["2026-11-24",307482,97702,72133,1606,25569,8.32,202959,228150,-25191,-8.19,5215,5593,-378,-0.12],
-["2026-12-01",313307,100895,73509,2213,27386,8.74,205800,230258,-24458,-7.81,4399,7327,-2928,-0.93]
+["2026-12-01",313307,100895,73509,2213,27386,8.74,205800,230258,-24458,-7.81,4399,7327,-2928,-0.93],
+["2026-12-08",337349,104410,83276,4990,21134,6.26,224165,242986,-18821,-5.58,3784,6097,-2313,-0.69]
 ]}
