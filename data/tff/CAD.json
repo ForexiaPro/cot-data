@@ -1,4 +1,4 @@
-{"market":"CAD","name":"Canadian dollar","cftc_code":"090741","exchange":"CME","report":"tff","source":"CFTC Commitments of Traders, TFF (Traders in Financial Futures) - Futures Only (publicreporting.cftc.gov, dataset gpe5-46if)","first":"2010-01-05","last":"2026-12-08","columns":["date","open_interest","dealer_long","dealer_short","dealer_net","dealer_net_pct_oi","asset_manager_long","asset_manager_short","asset_manager_net","asset_manager_net_pct_oi","leveraged_funds_long","leveraged_funds_short","leveraged_funds_net","leveraged_funds_net_pct_oi","other_reportable_long","other_reportable_short","other_reportable_net","other_reportable_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
+{"market":"CAD","name":"Canadian dollar","cftc_code":"090741","exchange":"CME","report":"tff","source":"CFTC Commitments of Traders, TFF (Traders in Financial Futures) - Futures Only (publicreporting.cftc.gov, dataset gpe5-46if)","first":"2010-01-05","last":"2026-12-16","columns":["date","open_interest","dealer_long","dealer_short","dealer_net","dealer_net_pct_oi","asset_manager_long","asset_manager_short","asset_manager_net","asset_manager_net_pct_oi","leveraged_funds_long","leveraged_funds_short","leveraged_funds_net","leveraged_funds_net_pct_oi","other_reportable_long","other_reportable_short","other_reportable_net","other_reportable_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
 ["2010-01-05",107554,663,76594,-75931,-70.6,7045,6448,597,0.56,52082,6474,45608,42.4,3865,609,3256,3.03,42003,15533,26470,24.61],
 ["2010-01-12",117310,1160,86777,-85617,-72.98,8243,6770,1473,1.26,59232,3722,55510,47.32,4782,1467,3315,2.83,41882,16563,25319,21.58],
 ["2010-01-19",120271,2282,89246,-86964,-72.31,6120,7347,-1227,-1.02,61031,2697,58334,48.5,4478,1516,2962,2.46,44375,17480,26895,22.36],
@@ -882,5 +882,7 @@
 ["2026-11-17",358186,148876,80173,68703,19.18,121071,115706,5365,1.5,33563,105681,-72118,-20.13,13827,4605,9222,2.57,29055,40227,-11172,-3.12],
 ["2026-11-24",395468,149969,81864,68105,17.22,114837,105846,8991,2.27,36362,108159,-71797,-18.15,13641,6072,7569,1.91,27012,39880,-12868,-3.25],
 ["2026-12-01",353774,161203,63324,97879,27.67,77773,105892,-28119,-7.95,34581,98937,-64356,-18.19,11944,6009,5935,1.68,28619,39958,-11339,-3.21],
-["2026-12-08",360559,184246,46438,137808,38.22,36127,114627,-78500,-21.77,35925,93394,-57469,-15.94,12566,5631,6935,1.92,30855,39629,-8774,-2.43]
+["2026-12-08",360559,184246,46438,137808,38.22,36127,114627,-78500,-21.77,35925,93394,-57469,-15.94,12566,5631,6935,1.92,30855,39629,-8774,-2.43],
+["2026-12-14",407768,191999,44963,147036,36.06,40157,117991,-77834,-19.09,35472,108918,-73446,-18.01,14484,3082,11402,2.8,28824,35982,-7158,-1.76],
+["2026-12-16",299884,144132,7640,136492,45.51,41652,125434,-83782,-27.94,48310,105478,-57168,-19.06,15114,2687,12427,4.14,28535,36504,-7969,-2.66]
 ]}

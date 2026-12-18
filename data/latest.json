@@ -1,500 +1,500 @@
 {
-  "report_date": "2026-12-08",
-  "released": "2026-12-11T20:30:00.000Z",
+  "report_date": "2026-12-16",
+  "released": "2026-12-19T20:30:00.000Z",
   "source": "CFTC Commitments of Traders (public domain). Compiled by Forexia: https://forexiapro.com/cot-report/?via=cot-data",
   "markets": [
     {
       "id": "EUR",
       "name": "Euro FX",
       "code": "099741",
-      "report_date": "2026-12-08",
-      "open_interest": 911914,
+      "report_date": "2026-12-16",
+      "open_interest": 846693,
       "legacy": {
         "noncommercial": {
-          "net": -82516,
-          "net_change_1w": 12578,
-          "net_pct_oi": -9.05
+          "net": -80294,
+          "net_change_1w": -4539,
+          "net_pct_oi": -9.48
         },
         "commercial": {
-          "net": 57908,
-          "net_change_1w": -4900,
-          "net_pct_oi": 6.35
+          "net": 42462,
+          "net_change_1w": 292,
+          "net_pct_oi": 5.02
         },
         "nonreportable": {
-          "net": 24608,
-          "net_change_1w": -7678,
-          "net_pct_oi": 2.7
+          "net": 37832,
+          "net_change_1w": 4247,
+          "net_pct_oi": 4.47
         }
       },
       "tff": {
         "dealer": {
-          "net": -193115,
-          "net_change_1w": -23990,
-          "net_pct_oi": -21.18
+          "net": -190456,
+          "net_change_1w": 5783,
+          "net_pct_oi": -22.49
         },
         "asset_manager": {
-          "net": 241488,
-          "net_change_1w": 53251,
-          "net_pct_oi": 26.48
+          "net": 241819,
+          "net_change_1w": -4228,
+          "net_pct_oi": 28.56
         },
         "leveraged_funds": {
-          "net": -81580,
-          "net_change_1w": -18879,
-          "net_pct_oi": -8.95
+          "net": -79224,
+          "net_change_1w": -2786,
+          "net_pct_oi": -9.36
         },
         "other_reportable": {
-          "net": 8599,
-          "net_change_1w": -2704,
-          "net_pct_oi": 0.94
+          "net": -9971,
+          "net_change_1w": -3016,
+          "net_pct_oi": -1.18
         },
         "nonreportable": {
-          "net": 24608,
-          "net_change_1w": -7678,
-          "net_pct_oi": 2.7
+          "net": 37832,
+          "net_change_1w": 4247,
+          "net_pct_oi": 4.47
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "GBP",
       "name": "British pound",
       "code": "096742",
-      "report_date": "2026-12-08",
-      "open_interest": 321465,
+      "report_date": "2026-12-16",
+      "open_interest": 247536,
       "legacy": {
         "noncommercial": {
-          "net": -10735,
-          "net_change_1w": 25280,
-          "net_pct_oi": -3.34
+          "net": -10105,
+          "net_change_1w": 3275,
+          "net_pct_oi": -4.08
         },
         "commercial": {
-          "net": 27992,
-          "net_change_1w": -25963,
-          "net_pct_oi": 8.71
+          "net": 27160,
+          "net_change_1w": -2923,
+          "net_pct_oi": 10.97
         },
         "nonreportable": {
-          "net": -17257,
-          "net_change_1w": 683,
-          "net_pct_oi": -5.37
+          "net": -17055,
+          "net_change_1w": -352,
+          "net_pct_oi": -6.89
         }
       },
       "tff": {
         "dealer": {
-          "net": 70394,
-          "net_change_1w": -23131,
-          "net_pct_oi": 21.9
+          "net": 55947,
+          "net_change_1w": -13623,
+          "net_pct_oi": 22.6
         },
         "asset_manager": {
-          "net": -57908,
-          "net_change_1w": 36677,
-          "net_pct_oi": -18.01
+          "net": -36213,
+          "net_change_1w": 4509,
+          "net_pct_oi": -14.63
         },
         "leveraged_funds": {
-          "net": 7144,
-          "net_change_1w": -13549,
-          "net_pct_oi": 2.22
+          "net": 5188,
+          "net_change_1w": 11737,
+          "net_pct_oi": 2.1
         },
         "other_reportable": {
-          "net": -2373,
-          "net_change_1w": -680,
-          "net_pct_oi": -0.74
+          "net": -7867,
+          "net_change_1w": -2271,
+          "net_pct_oi": -3.18
         },
         "nonreportable": {
-          "net": -17257,
-          "net_change_1w": 683,
-          "net_pct_oi": -5.37
+          "net": -17055,
+          "net_change_1w": -352,
+          "net_pct_oi": -6.89
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "JPY",
       "name": "Japanese yen",
       "code": "097741",
-      "report_date": "2026-12-08",
-      "open_interest": 459519,
+      "report_date": "2026-12-16",
+      "open_interest": 373225,
       "legacy": {
         "noncommercial": {
-          "net": 40557,
-          "net_change_1w": -50058,
-          "net_pct_oi": 8.83
+          "net": 4824,
+          "net_change_1w": -9954,
+          "net_pct_oi": 1.29
         },
         "commercial": {
-          "net": -34226,
-          "net_change_1w": 44150,
-          "net_pct_oi": -7.45
+          "net": 4367,
+          "net_change_1w": 9938,
+          "net_pct_oi": 1.17
         },
         "nonreportable": {
-          "net": -6331,
-          "net_change_1w": 5908,
-          "net_pct_oi": -1.38
+          "net": -9191,
+          "net_change_1w": 16,
+          "net_pct_oi": -2.46
         }
       },
       "tff": {
         "dealer": {
-          "net": -18604,
-          "net_change_1w": 55601,
-          "net_pct_oi": -4.05
+          "net": 20320,
+          "net_change_1w": 5131,
+          "net_pct_oi": 5.44
         },
         "asset_manager": {
-          "net": -28857,
-          "net_change_1w": -81904,
-          "net_pct_oi": -6.28
+          "net": -32872,
+          "net_change_1w": 3754,
+          "net_pct_oi": -8.81
         },
         "leveraged_funds": {
-          "net": -644,
-          "net_change_1w": 24868,
-          "net_pct_oi": -0.14
+          "net": -27749,
+          "net_change_1w": -6865,
+          "net_pct_oi": -7.43
         },
         "other_reportable": {
-          "net": 54436,
-          "net_change_1w": -4473,
-          "net_pct_oi": 11.85
+          "net": 49492,
+          "net_change_1w": -2036,
+          "net_pct_oi": 13.26
         },
         "nonreportable": {
-          "net": -6331,
-          "net_change_1w": 5908,
-          "net_pct_oi": -1.38
+          "net": -9191,
+          "net_change_1w": 16,
+          "net_pct_oi": -2.46
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "CHF",
       "name": "Swiss franc",
       "code": "092741",
-      "report_date": "2026-12-08",
-      "open_interest": 141451,
+      "report_date": "2026-12-16",
+      "open_interest": 99081,
       "legacy": {
         "noncommercial": {
-          "net": -20487,
-          "net_change_1w": -12235,
-          "net_pct_oi": -14.48
+          "net": -20840,
+          "net_change_1w": 2868,
+          "net_pct_oi": -21.03
         },
         "commercial": {
-          "net": 34071,
-          "net_change_1w": 16817,
-          "net_pct_oi": 24.09
+          "net": 30499,
+          "net_change_1w": -3999,
+          "net_pct_oi": 30.78
         },
         "nonreportable": {
-          "net": -13584,
-          "net_change_1w": -4582,
-          "net_pct_oi": -9.6
+          "net": -9659,
+          "net_change_1w": 1131,
+          "net_pct_oi": -9.75
         }
       },
       "tff": {
         "dealer": {
-          "net": 50915,
-          "net_change_1w": 15849,
-          "net_pct_oi": 35.99
+          "net": 50099,
+          "net_change_1w": -1247,
+          "net_pct_oi": 50.56
         },
         "asset_manager": {
-          "net": -26195,
-          "net_change_1w": -11568,
-          "net_pct_oi": -18.52
+          "net": -28308,
+          "net_change_1w": -359,
+          "net_pct_oi": -28.57
         },
         "leveraged_funds": {
-          "net": -11754,
-          "net_change_1w": 301,
-          "net_pct_oi": -8.31
+          "net": -12750,
+          "net_change_1w": 475,
+          "net_pct_oi": -12.87
         },
         "other_reportable": {
           "net": 618,
           "net_change_1w": 0,
-          "net_pct_oi": 0.44
+          "net_pct_oi": 0.62
         },
         "nonreportable": {
-          "net": -13584,
-          "net_change_1w": -4582,
-          "net_pct_oi": -9.6
+          "net": -9659,
+          "net_change_1w": 1131,
+          "net_pct_oi": -9.75
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "CAD",
       "name": "Canadian dollar",
       "code": "090741",
-      "report_date": "2026-12-08",
-      "open_interest": 360559,
+      "report_date": "2026-12-16",
+      "open_interest": 299884,
       "legacy": {
         "noncommercial": {
-          "net": -105031,
-          "net_change_1w": -39936,
-          "net_pct_oi": -29.13
+          "net": -126089,
+          "net_change_1w": -4041,
+          "net_pct_oi": -42.05
         },
         "commercial": {
-          "net": 113805,
-          "net_change_1w": 37371,
-          "net_pct_oi": 31.56
+          "net": 134058,
+          "net_change_1w": 4852,
+          "net_pct_oi": 44.7
         },
         "nonreportable": {
-          "net": -8774,
-          "net_change_1w": 2565,
-          "net_pct_oi": -2.43
+          "net": -7969,
+          "net_change_1w": -811,
+          "net_pct_oi": -2.66
         }
       },
       "tff": {
         "dealer": {
-          "net": 137808,
-          "net_change_1w": 39929,
-          "net_pct_oi": 38.22
+          "net": 136492,
+          "net_change_1w": -10544,
+          "net_pct_oi": 45.51
         },
         "asset_manager": {
-          "net": -78500,
-          "net_change_1w": -50381,
-          "net_pct_oi": -21.77
+          "net": -83782,
+          "net_change_1w": -5948,
+          "net_pct_oi": -27.94
         },
         "leveraged_funds": {
-          "net": -57469,
-          "net_change_1w": 6887,
-          "net_pct_oi": -15.94
+          "net": -57168,
+          "net_change_1w": 16278,
+          "net_pct_oi": -19.06
         },
         "other_reportable": {
-          "net": 6935,
-          "net_change_1w": 1000,
-          "net_pct_oi": 1.92
+          "net": 12427,
+          "net_change_1w": 1025,
+          "net_pct_oi": 4.14
         },
         "nonreportable": {
-          "net": -8774,
-          "net_change_1w": 2565,
-          "net_pct_oi": -2.43
+          "net": -7969,
+          "net_change_1w": -811,
+          "net_pct_oi": -2.66
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "AUD",
       "name": "Australian dollar",
       "code": "232741",
-      "report_date": "2026-12-08",
-      "open_interest": 515829,
+      "report_date": "2026-12-16",
+      "open_interest": 292938,
       "legacy": {
         "noncommercial": {
-          "net": -95822,
-          "net_change_1w": 71559,
-          "net_pct_oi": -18.58
+          "net": -88451,
+          "net_change_1w": -9489,
+          "net_pct_oi": -30.19
         },
         "commercial": {
-          "net": 95038,
-          "net_change_1w": -71375,
-          "net_pct_oi": 18.42
+          "net": 88921,
+          "net_change_1w": 7155,
+          "net_pct_oi": 30.35
         },
         "nonreportable": {
-          "net": 784,
-          "net_change_1w": -184,
-          "net_pct_oi": 0.15
+          "net": -470,
+          "net_change_1w": 2334,
+          "net_pct_oi": -0.16
         }
       },
       "tff": {
         "dealer": {
-          "net": 57414,
-          "net_change_1w": -66377,
-          "net_pct_oi": 11.13
+          "net": 48691,
+          "net_change_1w": -2949,
+          "net_pct_oi": 16.62
         },
         "asset_manager": {
-          "net": -69971,
-          "net_change_1w": 67589,
-          "net_pct_oi": -13.56
+          "net": -70396,
+          "net_change_1w": -3780,
+          "net_pct_oi": -24.03
         },
         "leveraged_funds": {
-          "net": 8728,
-          "net_change_1w": -893,
-          "net_pct_oi": 1.69
+          "net": 20437,
+          "net_change_1w": 4847,
+          "net_pct_oi": 6.98
         },
         "other_reportable": {
-          "net": 3045,
-          "net_change_1w": -135,
+          "net": 1738,
+          "net_change_1w": -452,
           "net_pct_oi": 0.59
         },
         "nonreportable": {
-          "net": 784,
-          "net_change_1w": -184,
-          "net_pct_oi": 0.15
+          "net": -470,
+          "net_change_1w": 2334,
+          "net_pct_oi": -0.16
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "NZD",
       "name": "New Zealand dollar",
       "code": "112741",
-      "report_date": "2026-12-08",
-      "open_interest": 199526,
+      "report_date": "2026-12-16",
+      "open_interest": 132894,
       "legacy": {
         "noncommercial": {
-          "net": -52069,
-          "net_change_1w": 6689,
-          "net_pct_oi": -26.1
+          "net": -45911,
+          "net_change_1w": 362,
+          "net_pct_oi": -34.55
         },
         "commercial": {
-          "net": 57175,
-          "net_change_1w": -6340,
-          "net_pct_oi": 28.66
+          "net": 49250,
+          "net_change_1w": -886,
+          "net_pct_oi": 37.06
         },
         "nonreportable": {
-          "net": -5106,
-          "net_change_1w": -349,
-          "net_pct_oi": -2.56
+          "net": -3339,
+          "net_change_1w": 524,
+          "net_pct_oi": -2.51
         }
       },
       "tff": {
         "dealer": {
-          "net": 68604,
-          "net_change_1w": -7283,
-          "net_pct_oi": 34.38
+          "net": 59208,
+          "net_change_1w": -3601,
+          "net_pct_oi": 44.55
         },
         "asset_manager": {
-          "net": -40129,
-          "net_change_1w": 10227,
-          "net_pct_oi": -20.11
+          "net": -35491,
+          "net_change_1w": 1282,
+          "net_pct_oi": -26.71
         },
         "leveraged_funds": {
-          "net": -22214,
-          "net_change_1w": -3207,
-          "net_pct_oi": -11.13
+          "net": -21662,
+          "net_change_1w": 1683,
+          "net_pct_oi": -16.3
         },
         "other_reportable": {
-          "net": -1155,
-          "net_change_1w": 612,
-          "net_pct_oi": -0.58
+          "net": 1284,
+          "net_change_1w": 112,
+          "net_pct_oi": 0.97
         },
         "nonreportable": {
-          "net": -5106,
-          "net_change_1w": -349,
-          "net_pct_oi": -2.56
+          "net": -3339,
+          "net_change_1w": 524,
+          "net_pct_oi": -2.51
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "MXN",
       "name": "Mexican peso",
       "code": "095741",
-      "report_date": "2026-12-08",
-      "open_interest": 337349,
+      "report_date": "2026-12-16",
+      "open_interest": 158479,
       "legacy": {
         "noncommercial": {
-          "net": 21134,
-          "net_change_1w": -6252,
-          "net_pct_oi": 6.26
+          "net": -25039,
+          "net_change_1w": -52236,
+          "net_pct_oi": -15.8
         },
         "commercial": {
-          "net": -18821,
-          "net_change_1w": 5637,
-          "net_pct_oi": -5.58
+          "net": 27781,
+          "net_change_1w": 51871,
+          "net_pct_oi": 17.53
         },
         "nonreportable": {
-          "net": -2313,
-          "net_change_1w": 615,
-          "net_pct_oi": -0.69
+          "net": -2742,
+          "net_change_1w": 365,
+          "net_pct_oi": -1.73
         }
       },
       "tff": {
         "dealer": {
-          "net": 39328,
-          "net_change_1w": 1316,
-          "net_pct_oi": 11.66
+          "net": 13067,
+          "net_change_1w": -27950,
+          "net_pct_oi": 8.25
         },
         "asset_manager": {
-          "net": -35808,
-          "net_change_1w": 2085,
-          "net_pct_oi": -10.61
+          "net": -35147,
+          "net_change_1w": -1264,
+          "net_pct_oi": -22.18
         },
         "leveraged_funds": {
-          "net": 54727,
-          "net_change_1w": -4426,
-          "net_pct_oi": 16.22
+          "net": 13509,
+          "net_change_1w": -39247,
+          "net_pct_oi": 8.52
         },
         "other_reportable": {
-          "net": -55934,
-          "net_change_1w": 410,
-          "net_pct_oi": -16.58
+          "net": 11313,
+          "net_change_1w": 68096,
+          "net_pct_oi": 7.14
         },
         "nonreportable": {
-          "net": -2313,
-          "net_change_1w": 615,
-          "net_pct_oi": -0.69
+          "net": -2742,
+          "net_change_1w": 365,
+          "net_pct_oi": -1.73
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "USD",
       "name": "US dollar index",
       "code": "098662",
-      "report_date": "2026-12-08",
-      "open_interest": 53106,
+      "report_date": "2026-12-16",
+      "open_interest": 53870,
       "legacy": {
         "noncommercial": {
-          "net": 11746,
-          "net_change_1w": -756,
-          "net_pct_oi": 22.12
+          "net": 17617,
+          "net_change_1w": 115,
+          "net_pct_oi": 32.7
         },
         "commercial": {
-          "net": -13796,
-          "net_change_1w": 819,
-          "net_pct_oi": -25.98
+          "net": -19526,
+          "net_change_1w": 298,
+          "net_pct_oi": -36.25
         },
         "nonreportable": {
-          "net": 2050,
-          "net_change_1w": -63,
-          "net_pct_oi": 3.86
+          "net": 1909,
+          "net_change_1w": -413,
+          "net_pct_oi": 3.54
         }
       },
       "tff": {
         "dealer": {
-          "net": -20598,
-          "net_change_1w": 230,
-          "net_pct_oi": -38.79
+          "net": -25591,
+          "net_change_1w": 237,
+          "net_pct_oi": -47.51
         },
         "asset_manager": {
-          "net": 21735,
-          "net_change_1w": 2181,
-          "net_pct_oi": 40.93
+          "net": 22006,
+          "net_change_1w": 762,
+          "net_pct_oi": 40.85
         },
         "leveraged_funds": {
-          "net": -3780,
-          "net_change_1w": -2234,
-          "net_pct_oi": -7.12
+          "net": 1386,
+          "net_change_1w": -1079,
+          "net_pct_oi": 2.57
         },
         "other_reportable": {
-          "net": 593,
-          "net_change_1w": -114,
-          "net_pct_oi": 1.12
+          "net": 290,
+          "net_change_1w": 493,
+          "net_pct_oi": 0.54
         },
         "nonreportable": {
-          "net": 2050,
-          "net_change_1w": -63,
-          "net_pct_oi": 3.86
+          "net": 1909,
+          "net_change_1w": -413,
+          "net_pct_oi": 3.54
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     },
     {
       "id": "XAU",
       "name": "Gold",
       "code": "088691",
-      "report_date": "2026-12-08",
-      "open_interest": 352525,
+      "report_date": "2026-12-16",
+      "open_interest": 365321,
       "legacy": {
         "noncommercial": {
-          "net": 160260,
-          "net_change_1w": 9022,
-          "net_pct_oi": 45.46
+          "net": 168557,
+          "net_change_1w": 844,
+          "net_pct_oi": 46.14
         },
         "commercial": {
-          "net": -181263,
-          "net_change_1w": -9673,
-          "net_pct_oi": -51.42
+          "net": -190375,
+          "net_change_1w": -982,
+          "net_pct_oi": -52.11
         },
         "nonreportable": {
-          "net": 21003,
-          "net_change_1w": 651,
-          "net_pct_oi": 5.96
+          "net": 21818,
+          "net_change_1w": 138,
+          "net_pct_oi": 5.97
         }
       },
-      "released": "2026-12-11T20:30:00.000Z"
+      "released": "2026-12-19T20:30:00.000Z"
     }
   ]
 }

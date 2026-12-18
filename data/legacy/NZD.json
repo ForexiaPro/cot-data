@@ -1,4 +1,4 @@
-{"market":"NZD","name":"New Zealand dollar","cftc_code":"112741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-08","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
+{"market":"NZD","name":"New Zealand dollar","cftc_code":"112741","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-16","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
 ["2010-01-05",23053,18106,5133,0,12973,56.27,1457,16490,-15033,-65.21,3490,1430,2060,8.94],
 ["2010-01-12",25732,21417,5734,0,15683,60.95,1196,18810,-17614,-68.45,3119,1188,1931,7.5],
 ["2010-01-19",26917,22397,6041,0,16356,60.76,1218,19664,-18446,-68.53,3302,1212,2090,7.76],
@@ -882,5 +882,7 @@
 ["2026-11-17",137149,17291,80536,1021,-63245,-46.11,114207,48525,65682,47.89,4630,7067,-2437,-1.78],
 ["2026-11-24",170016,19266,82480,9200,-63214,-37.18,131528,64719,66809,39.3,10022,13617,-3595,-2.11],
 ["2026-12-01",168951,17914,76672,3370,-58758,-34.78,143752,80237,63515,37.59,3915,8672,-4757,-2.82],
-["2026-12-08",199526,18575,70644,8193,-52069,-26.1,168695,111520,57175,28.66,4063,9169,-5106,-2.56]
+["2026-12-08",199526,18575,70644,8193,-52069,-26.1,168695,111520,57175,28.66,4063,9169,-5106,-2.56],
+["2026-12-14",210961,25399,71672,3335,-46273,-21.93,178034,127898,50136,23.77,4193,8056,-3863,-1.83],
+["2026-12-16",132894,26094,72005,889,-45911,-34.55,101663,52413,49250,37.06,4248,7587,-3339,-2.51]
 ]}

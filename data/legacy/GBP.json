@@ -1,4 +1,4 @@
-{"market":"GBP","name":"British pound","cftc_code":"096742","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-08","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
+{"market":"GBP","name":"British pound","cftc_code":"096742","exchange":"CME","report":"legacy","source":"CFTC Commitments of Traders, Legacy - Futures Only (publicreporting.cftc.gov, dataset 6dca-aqww)","first":"2010-01-05","last":"2026-12-16","columns":["date","open_interest","noncommercial_long","noncommercial_short","noncommercial_spreading","noncommercial_net","noncommercial_net_pct_oi","commercial_long","commercial_short","commercial_net","commercial_net_pct_oi","nonreportable_long","nonreportable_short","nonreportable_net","nonreportable_net_pct_oi"],"rows":[
 ["2010-01-05",92891,18031,51595,44,-33564,-36.13,60287,14463,45824,49.33,14529,26789,-12260,-13.2],
 ["2010-01-12",89147,15182,50649,110,-35467,-39.78,56340,11583,44757,50.21,17515,26805,-9290,-10.42],
 ["2010-01-19",83337,21199,41370,419,-20171,-24.2,41982,17464,24518,29.42,19737,24084,-4347,-5.22],
@@ -882,5 +882,7 @@
 ["2026-11-17",233499,70999,103303,5992,-32304,-13.83,133018,88164,44854,19.21,23490,36040,-12550,-5.37],
 ["2026-11-24",258288,66393,103006,19084,-36613,-14.18,151018,98804,52214,20.22,21793,37394,-15601,-6.04],
 ["2026-12-01",281929,65930,101945,20928,-36015,-12.77,173758,119803,53955,19.14,21313,39253,-17940,-6.36],
-["2026-12-08",321465,88842,99577,8738,-10735,-3.34,200485,172493,27992,8.71,23400,40657,-17257,-5.37]
+["2026-12-08",321465,88842,99577,8738,-10735,-3.34,200485,172493,27992,8.71,23400,40657,-17257,-5.37],
+["2026-12-14",349916,94708,108088,7095,-13380,-3.82,225139,195056,30083,8.6,22974,39677,-16703,-4.77],
+["2026-12-16",247536,94399,104504,3098,-10105,-4.08,127814,100654,27160,10.97,22225,39280,-17055,-6.89]
 ]}
